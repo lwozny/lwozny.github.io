@@ -58,6 +58,8 @@ Download my latest CV, 2024,<a href="/assets/pdf/cv.pdf">CV</a>
 <p>
 <ul>  
 
+<li> since September 2026 - Researcher, GRAPE</li>
+
 <li> since July 2024 - Full Professor, Department of Quantitative Economics, SGH</li>
 
 <li> 2017 - 2024 - Associate Professor, Department of Quantitative Economics, SGH</li>

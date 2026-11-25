@@ -13,7 +13,7 @@ news: true
 social: true
 ---
 
-I am a Full Professor at the SGH Warsaw School of Economics, Department of Quantitative Economics. 
+I am a Full Professor at the SGH Warsaw School of Economics, Department of Quantitative Economics and a Researcher at GRAPE. 
 
 My research interests include behavioral aspects of decision making including time consistency, self control, uncertainty aversion and altruism. I am also developing some results in stochastic and large games. Tools I have extended include monotone comparative statics and its dynamic counterpart as well as a methodology of analyzing recursive competitive equilibria. 
 

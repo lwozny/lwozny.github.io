@@ -7,15 +7,24 @@ description: working papers and some older stuff
 
 <hr />
 
-<h4 id=""><a href="/assets/pdf/Kindness_Altruism.pdf"> On pure altruism</a>, 2026 (joint with Pawel Dziewulski)</h4>
+<h4 id=""><a href="/assets/pdf/Endogenous_preference_formation_2026.pdf"> Endogenous preference formation in social interaction: The case of altruism</a>, 2026 (joint with Pawel Dziewulski)</h4>
 
 <p>
-We propose a general framework for studying altruistic behaviour across a wide range of economic settings. In our approach, an agent (the parent) is represented
-by a function that maps the preferences of those they interact with (the descendant) into their own, thus capturing how one’s objectives adjust in response to
-the preferences of others. Within this framework, we introduce and characterise a natural notion of comparative altruism: one parent is said to be more altruistic
-than another if the former’s choices are always preferred by the descendant to the choices of the latter, for any possible preferences of the descendant. We use our
-insights to propose a definition of absolute altruism and show its equivalence to the parent obeying the Pareto principle when making decisions. Our results have
-immediate implications for various economic applications, including comparative statics in charitable giving and the problem of optimal choice of pocket-money in multi-dimensional consumption spaces.</p>
+How do individual preferences evolve in social interactions? This paper addresses
+this question by developing a theoretical framework for analysing endogenous preference
+formation. We model each individual’s preferences as a function of the
+preferences of others, which allows us to study other-regarding behaviour based
+purely on the ordinal notion of preferences, avoiding interpersonal comparisons of
+cardinal utility that underlie existing models of interdependent preferences. In our
+main result, we provide conditions under which mutually interdependent preferences
+converge to a stable configuration and establish the comparative statics of
+the resulting equilibria. Our argument depends critically on the notion of altruism,
+which we define and characterise within our framework. We apply the theory
+to charitable giving, Bergstrom’s (1989) ``true lovers hate spaghetti'' paradox, and
+games with payoff externalities, showing how the ordinal approach changes the interpretation
+of behaviour that is puzzling under conventional models.</p>
+
+A part of our results we previously circulated in the WP entitled <a href="/assets/pdf/Kindness_Altruism.pdf">On pure altruism</a>. 
 <hr />
 
 

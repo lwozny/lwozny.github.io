@@ -69,6 +69,10 @@ description: Co-organized conferences / Conference talks / Invited talks
 <p>
 <ul>	
 
+<li> <b>Econometric Society Winter Meeting </b>, Warsaw, Poland, 2026 <br />
+paper: <i>  Loss aversion or preference imprecision? What drives the WTA-WTP disparity</i>.
+</li>
+
 <li> (25th Conference of) <b> Society for Advancement in Economic Theory</b>, Rio, Brazil, 2026 <br />
 session co-organizer & chair: <i> Topics in Dynamic Economies</i><br />
 paper: <i>  Loss aversion or preference imprecision? What drives the WTA-WTP disparity</i>.

@@ -87,11 +87,15 @@ Over the years we analyzed an open question of existence of Markov stationary eq
 </ul>
 </p>
 
-<h4><a>Altruism</a></h4>
+<h4><a>Altruism and endogenous preference formation</a></h4>
 
 <p>
 Together with Paweł Dziewulski, I recently started a new project on characterizing pure (or non-paternalistic) altruism at a purely ordinal level. It often happens that taking a step back and being more general allows one to see things more clearly. This is an ongoing project, and new papers will be available soon. This set of papers also includes one of my few experiments: in this one we report strong correlations between temptations, self-control and paternalism.
 <ul>  
+
+<li> <a href="/assets/pdf/Endogenous_preference_formation_2026.pdf"> Endogenous preference formation in social interaction: The case of altruism</a>, 2026, (with P.Dziewulski).</li>
+
+<li> <a href="https://arxiv.org/pdf/2612.09278v1">Lattice structure of the preference space under consistency orderings</a>, 2026, (with P.Dziewulski).</li>
 
 <li> <a href="/assets/pdf/Kindness_Altruism.pdf">On pure altruism</a>, 2026, (with P.Dziewulski).</li>
 

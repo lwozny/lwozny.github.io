@@ -2,7 +2,7 @@
 layout: page
 permalink: /topics/
 title: topics 
-description: Contribution by topics  
+description: Contributions by topics  
 ---
 
 
@@ -143,7 +143,7 @@ In these papers we proposed a new, iterative method for conducting equilibrium c
 <p>
 <ul>  
 
-<li> <a href="/assets/pdf/BORW.pdf">Iterative monotone comparative statics</a>, 2025, (with L.Balbus, W.Olszewski and K.Reffett).</li>
+<li> <a href="/assets/pdf/BORW.pdf">Iterative monotone comparative statics</a>, 2026, (with L.Balbus, W.Olszewski and K.Reffett).</li>
 
 <li> A Tarski-Kantorovich theorem for correspondences,  <a href="https://doi.org/10.1016/j.jmateco.2025.103106">Journal of Mathematical Economics</a>, 2025, (with L.Balbus, W.Olszewski, K.Reffett),         [<a href="/assets/pdf/Tarski.pdf" target="_blank">PDF</a>]. </li>
 
@@ -153,7 +153,7 @@ In these papers we proposed a new, iterative method for conducting equilibrium c
 <h4><a>Indifference prices and preferences over prospects </a></h4>
 
 <p>
-This is our new research agenda on measuring uncertainty. It involves studying loss aversion and identifying reference points via indifference prices over prospects. Puzzled by WTA-WTP disparity? We show its not a behavioral phenomenon but a nice measure of uncertainty aversion.
+This is our new research agenda on measuring uncertainty. It involves studying loss aversion and identifying reference points via indifference prices over prospects. Puzzled by WTA-WTP disparity? We show its not a behavioral phenomenon but a nice measure of uncertainty aversion. A new paper on Dutch books is coming soon.
 <ul>  
 
 <li> <a href="/assets/pdf/wtawtp.pdf">Loss aversion or preference imprecision? What drives the WTA-WTP disparity?</a>, 2026, (with M.Lewandowski and M.Jakubczyk).</li>

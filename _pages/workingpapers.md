@@ -26,7 +26,7 @@ of behaviour that is puzzling under conventional models.</p>
 
 A part of our results we previously circulated in the WP entitled <a href="/assets/pdf/Kindness_Altruism.pdf">On pure altruism</a>. 
 
-Some technical results related to this projects can be found here. In particular we prove a:<a href="https://arxiv.org/pdf/2612.09278v1">Lattice structure of the preference space under consistency orderings.</a>. 
+Some technical results related to this projects can be found here. In particular we prove a: <a href="https://arxiv.org/pdf/2612.09278v1">Lattice structure of the preference space</a> under consistency orderings. 
 <hr />
 
 

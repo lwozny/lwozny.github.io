@@ -1,9 +1,20 @@
 ---
 layout: post
-title:  SGcHat Po Prostu Ekonomia
+title:  SGcHat Po Prostu Ekonomia oraz Nobel z ekonomii
 date:   2024-03-26 16:40:16
 description: Seria podcastow o tematyce ekonomicznej, które współprowadzę z prof Igą Magdą
 ---
+
+Jak poskromić sztuczną inteligencję? Teoria gier i AI alignment. Rozmowa z prof Piotrem Dworczakiem (Nortwestern U, U of Kologne, GRAPE).
+[Youtube](https://www.youtube.com/watch?v=tVqdTsdyrjw) lub [Spotify](https://open.spotify.com/episode/17vubmzB7uIbqFkzZxBfX1?si=fPWN6x5zR4qSTBWCn44l3Q)
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/17vubmzB7uIbqFkzZxBfX1?utm_source=generator&si=9723caeb457a4363" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+Creative destruction and growth. Rozmowa z prof Philippe Aghion (College de France, INSEAD, London School of Economics).
+[Spotify](https://open.spotify.com/episode/0Ti91KvlyjjsPee2r8q4uT?si=qsxNzdEKSOW3lP3LBRaq1Q)
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/0Ti91KvlyjjsPee2r8q4uT?utm_source=generator&si=09c7442ba9534ed6" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
 Zintegrowana sieć kolejowa - masterplan, który zszywa Polskę. Rozmowa z prof Michałem Wolańskim (SGH) oraz Michałem Pyzikiem (Port Polska).
 [Youtube](https://www.youtube.com/watch?v=gccTCr6fBnA) lub [Spotify](https://open.spotify.com/episode/1vQTQiLcESuY9Cj4CwqCDY?si=5ChH6bMSQ5KYJJ0QQXiokA)
 
